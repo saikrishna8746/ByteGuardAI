@@ -1,0 +1,72 @@
+# Core Dependencies
+numpy==1.24.3
+scipy==1.11.1
+pandas==2.0.3
+scikit-learn==1.3.0
+
+# Deep Learning
+tensorflow==2.13.0
+keras==2.13.1
+torch==2.0.1
+torchvision==0.15.2
+
+# Data Processing
+Pillow==10.0.0
+opencv-python==4.8.0.74
+
+# API & Web
+flask==3.0.0
+fastapi==0.103.0
+uvicorn==0.23.2
+pydantic==2.3.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.21
+pymongo==4.5.0
+
+# Visualization & Analysis
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.16.1
+tensorboard==2.13.0
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
+tqdm==4.66.1
+requests==2.31.0
+click==8.1.7
+
+# Security & Hashing
+cryptography==41.0.3
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+pytest-flask==1.2.0
+pytest-asyncio==0.21.1
+
+# Code Quality
+flake8==6.0.0
+black==23.9.1
+isort==5.12.0
+pylint==2.17.5
+mypy==1.5.1
+
+# Documentation
+sphinx==7.2.5
+sphinx-rtd-theme==1.3.0
+
+# Deployment
+gunicorn==21.2.0
+docker==6.1.3
+
+# Additional ML Tools
+xgboost==2.0.0
+lightgbm==4.0.0
+catboost==1.2.1
+
+# Logging & Monitoring
+python-json-logger==2.0.7
+loguru==0.7.0
